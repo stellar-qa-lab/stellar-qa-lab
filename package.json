@@ -1,0 +1,51 @@
+{
+  "name": "stellar-qa-lab",
+  "version": "0.0.1",
+  "description": "TypeScript-first integration-testing toolkit for Stellar applications",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:package": "vitest run --config vitest.package.config.ts",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@stellar/stellar-sdk": "^15.1.0"
+  },
+  "devDependencies": {
+    "@stellar/stellar-sdk": "^15.1.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "keywords": [
+    "stellar",
+    "testing",
+    "qa",
+    "integration"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stellar-qa-lab/stellar-qa-lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stellar-qa-lab/stellar-qa-lab/issues"
+  },
+  "homepage": "https://github.com/stellar-qa-lab/stellar-qa-lab#readme"
+}

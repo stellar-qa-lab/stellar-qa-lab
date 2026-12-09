@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Coverage output
+coverage/
+.nyc_output/
+
+# Environment files containing secrets
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+
+# Credentials and local tooling configuration
+.npmrc
+.npmrc.*
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS-specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test and benchmark artifacts
+*.tsbuildinfo
+.vitest/
+*.tgz
+
+# TypeScript cache
+.tscache/
